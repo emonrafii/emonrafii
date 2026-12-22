@@ -8,8 +8,8 @@ I'm a developer building web apps and AI-powered tools.
 - [Swemon AI Voice Agent](https://github.com/emonrafii/Swemon-AI-Voice-Agent) — ...
 
 ## Tech I use
-JavaScript · React · Node.js · Express · MongoDB
+JavaScript · React · Node.js · Express · MongoDB · React Native
 
 ## Contact
-- Email: তোমার ইমেইল
-- LinkedIn: তোমার LinkedIn profile
+- Email: emonrafi3@gmail.com
+- LinkedIn: https://www.linkedin.com/in/md-emon-islam-rafi-812762430/
