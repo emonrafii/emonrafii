@@ -7,18 +7,14 @@ I enjoy turning ideas into practical software. I work with modern web technologi
 ---
 
 ## 🚀 Featured Projects
-
 ### [Find Ambulance](https://github.com/emonrafii/Find-Ambulance)
 A project focused on helping people find ambulance services.  
-**Tech:** Add the technologies used in this project
 
 ### [Shift Classes](https://github.com/emonrafii/Shift-Classes)
 A class scheduling and management application.  
-**Tech:** Add the technologies used in this project
 
 ### [Swemon AI Voice Agent](https://github.com/emonrafii/Swemon-AI-Voice-Agent)
 An AI voice agent project with a web client and server.  
-**Tech:** Add the technologies used in this project
 
 ---
 
