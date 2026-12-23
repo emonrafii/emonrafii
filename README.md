@@ -6,18 +6,6 @@ I enjoy turning ideas into practical software. I work with modern web technologi
 
 ---
 
-## 🚀 Featured Projects
-### [Find Ambulance](https://github.com/emonrafii/Find-Ambulance)
-A project focused on helping people find ambulance services.  
-
-### [Shift Classes](https://github.com/emonrafii/Shift-Classes)
-A class scheduling and management application.  
-
-### [Swemon AI Voice Agent](https://github.com/emonrafii/Swemon-AI-Voice-Agent)
-An AI voice agent project with a web client and server.  
-
----
-
 ## 🛠️ Technologies
 
 JavaScript · React · Node.js · Express · MongoDB
